@@ -1,93 +1,94 @@
-Drishti IAS – UI Automation Project
+🌐 Drishti IAS – UI Automation Project
 
 Automated UI appearance & UI functionality testing of the Drishti IAS Website:
-https://www.drishtiias.com/
+🔗 https://www.drishtiias.com/
 
-Using Selenium (Java)
+Using Selenium (Java) ⚙️
 
-1. Project Overview
+⭐ 1. Project Overview
 
 This automation project validates the UI layout, scrolling behavior, visual appearance, and element visibility of the Drishti IAS English portal.
 
-The test performs:
+✔️ The test performs:
 
-Complete homepage scrolling
+🔽 Complete homepage scrolling
 
-Screenshot capturing at different scroll positions
+📸 Screenshot capturing at different scroll positions
 
-Navigation to key sections (Prelims → Syllabus → Target)
+🧭 Navigation to key sections (Prelims → Syllabus → Target)
 
-UI visibility validation
+👀 UI visibility validation
 
-End-of-page detection using JavaScript
+📏 End-of-page detection using JavaScript
 
-Continuous UI monitoring after each page refresh
+🔄 Continuous UI monitoring after each page refresh
 
-The primary goal is to ensure the UI is stable, elements load correctly, and visual flow is consistent across the full page.
+🎯 The primary goal is to ensure the UI is stable, elements load correctly, and visual flow is consistent across the full page.
 
-2. Pages & UI Areas Covered
-2.1 Home Page (https://www.drishtiias.com/eng)
+📄 2. Pages & UI Areas Covered
+🏠 2.1 Home Page (https://www.drishtiias.com/eng
+)
 
 The automation covers:
 
-Opening the Home page
+🚀 Opening the Home page
 
-Validating primary menus
+🧩 Validating primary menus
 
-Navigating to “Prelims” section
+📌 Navigating to “Prelims” section
 
-Clicking “Syllabus & Strategy”
+📘 Clicking “Syllabus & Strategy”
 
-Clicking “Target Prelims”
+🎯 Clicking “Target Prelims”
 
-Full page scrolling
+⬇️ Full page scrolling
 
-Capturing the UI at every scroll step
+📷 Capturing the UI at every scroll step
 
-Refresh-after-scroll behavior validation
+🔃 Refresh-after-scroll behavior validation
 
-Detecting the end of the page using JavaScript viewport logic
+🪟 Detecting the end of the page using JavaScript viewport logic
 
-2.2 Prelims Section UI
+🌗 2.2 Prelims Section UI
 
 From the homepage:
 
-“Prelims” button expands the relevant section
+✳️ “Prelims” button expands the relevant section
 
-All major links and UI elements are visually validated
+📝 All major links and UI elements are visually validated
 
-Screenshot captures ensure correct layout and visibility
+📸 Screenshot captures ensure correct layout and visibility
 
-2.3 Syllabus & Strategy UI
+📚 2.3 Syllabus & Strategy UI
 
-Validates the Syllabus section
+✔️ Validates the Syllabus section
 
-Ensures the page loads correctly
+✔️ Ensures the page loads correctly
 
-Captures screenshot for UI verification
+📷 Captures screenshot for UI verification
 
-2.4 Target Prelims UI
+🎯 2.4 Target Prelims UI
 
-Verifies redirection to UPSC Prelims Syllabus page
+🔍 Verifies redirection to UPSC Prelims Syllabus page
 
-Confirms UI appearance and content visibility
+👁️ Confirms UI appearance and content visibility
 
-3. Tools & Technologies
+🛠️ 3. Tools & Technologies
 
-Java (JDK 24)
+☕ Java (JDK 24)
 
-Selenium (3.141.59)
+🧪 Selenium (3.141.59)
 
-TestNG (7.11.0)
+🧷 TestNG (7.11.0)
 
-Page Object Model (POM) Framework
+🧱 Page Object Model (POM) Framework
 
-JavaScript Executor
+⚡ JavaScript Executor
 
-ChromeDriver
+🖥️ ChromeDriver
 
-4. Project Structure
-4.1 SRC Folder (Main Code Directory)
+📂 4. Project Structure
+📁 4.1 SRC Folder (Main Code Directory)
 
 Contains the following 4 key packages:
 
@@ -95,96 +96,96 @@ Contains the following 4 key packages:
 
 Contains main test class:
 
-UI_Test
-Performs full UI visibility + scrolling + screenshot automation.
+🧪 UI_Test
+✔ Performs full UI visibility + scrolling + screenshot automation.
 
 2. Repository Package (Page Object Classes)
 
 Contains element locator classes:
 
-myRepo
+📌 myRepo
 Stores all web element XPaths for:
 
-Homepage
+🏠 Homepage
 
-Prelims
+🌗 Prelims
 
-Syllabus
+📘 Syllabus
 
-Target
+🎯 Target
 
-End-of-page detection element
+🔚 End-of-page detection element
 
 3. Assertions Package
 
 Contains assertion logic:
 
-Assertions
+✔️ Assertions
 Includes reusable UI assertion methods such as:
 
-verify visibility
+👁️ verify visibility
 
-verify clickable
+🖱️ verify clickable
 
-verify title
+🏷️ verify title
 
-verify text
+🔤 verify text
 
-verify URL
+🌐 verify URL
 
-general boolean assertions
+🔎 general boolean assertions
 
 4. Common Methods Package
 
-Common_Meath
+🔧 Common_Meath
 Contains common reusable functions:
 
-Launch browser
+🚀 Launch browser
 
-Load application
+🌐 Load application
 
-Scroll using JavaScript
+↕️ Scroll using JavaScript
 
-Screenshot capturing
+📸 Screenshot capturing
 
-Check if element is inside viewport
+👁️ Check if element is inside viewport
 
-5. Screenshots Folder
+🖼️ 5. Screenshots Folder
 
-Multiple auto-generated scrolling screenshots
+📂 Contains multiple auto-generated scrolling screenshots
 
-6. Test Execution
+▶️ 6. Test Execution
 
-Tests run using TestNG
+🧪 Tests run using TestNG
 
-Tests executed from UI_Test class
+🧵 Tests executed from UI_Test class
 
-JavaScript Executor used for scroll + end-of-page detection
+⚡ JavaScript Executor used for scroll + end-of-page detection
 
-7. HTML Report
+📊 7. HTML Report
 
 Generated TestNG HTML report stored in:
-HTML_Report Folder
+📁 HTML_Report Folder
 
-8. Sample Test Cases
+🧪 8. Sample Test Cases
 
-Application launch validation
+🚀 Application launch validation
 
-Homepage element visibility
+👁️ Homepage element visibility
 
-Prelims → Syllabus → Target navigation
+📌 Prelims → Syllabus → Target navigation
 
-Full page scroll behavior
+↕️ Full page scroll behavior
 
-Screenshot capturing
+📸 Screenshot capturing
 
-End-of-page detection
+🪟 End-of-page detection
 
-Page refresh validation
+🔄 Page refresh validation
 
-UI stability verification
+🧩 UI stability verification
 
-9. Author
+👤 9. Author
 
-Name: Anshul Sahu
-Role: QA Automation Engineer
+Name: ⭐ Anshul Sahu
+Role: 🧪 QA Automation Engineer
